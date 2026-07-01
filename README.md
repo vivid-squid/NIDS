@@ -29,7 +29,7 @@ MITRE ATT&CK mapping, plus a bar chart of the predicted class distribution.
 
 ## Accuracy
 **76.96%** held-out accuracy across 10 classes (stratified 80/20 split over
-the pooled dataset). This is near the honest ceiling for this feature set —
+the pooled dataset). This is near the honest ceiling for this feature set and
 verified against the official train/test split and an attack-only subset,
 both land in the same ~76-77% range. Published UNSW-NB15 benchmarks for
 genuine 10-way classification are typically 75-85%; ">90%" numbers usually
